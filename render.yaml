@@ -1,0 +1,23 @@
+services:
+  - type: worker
+    name: developer-info-telegram-bot
+    runtime: node
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "20"
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: SPREADSHEET_ID
+        value: 1_Udcpm6oIWIdROvbUEfhwohIHKt2NFdsFoHJZzA4AKc
+      - key: INDEX_SHEET_NAME
+        value: "Оглавление"
+      - key: CACHE_TTL_SECONDS
+        value: "600"
+      - key: ALLOWED_CHAT_IDS
+        value: ""

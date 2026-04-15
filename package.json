@@ -1,0 +1,21 @@
+{
+  "name": "developer-info-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for sales managers with developer conditions from Google Sheets.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.7",
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
